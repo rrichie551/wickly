@@ -2,6 +2,7 @@ import React, { useEffect, useRef, useState } from 'react';
 import { Animated, Easing, Image, Platform, StyleSheet, Text, View } from 'react-native';
 import type { Picked } from '../platform/images';
 import { Reveal, Screen } from '../ui/kit';
+import { imageSource } from '../ui/imageSource';
 import { colors, radius, space, text } from '../ui/theme';
 
 const STEPS = ['Finding the trend', 'Looking for patterns', 'Marking support and resistance', 'Writing it up in plain English'];
@@ -28,7 +29,7 @@ export default function Reading({ image }: { image: Picked }) {
     <Screen testID="reading" scroll={false}>
       <View style={{ flex: 1, justifyContent: 'center' }}>
         <View style={[s.frame, { aspectRatio: ratio }]} onLayout={(e) => setH(e.nativeEvent.layout.height)}>
-          <Image source={{ uri: image.uri }} style={StyleSheet.absoluteFill} resizeMode="cover" />
+          <Image source={imageSource(image.uri)} style={StyleSheet.absoluteFill} resizeMode="cover" />
           <View style={[StyleSheet.absoluteFill, { backgroundColor: 'rgba(245,242,234,0.10)' }]} />
           <Animated.View style={[s.sweep, { transform: [{ translateY: sweep.interpolate({ inputRange: [0, 1], outputRange: [0, Math.max(0, h - 2)] }) }] }]} />
         </View>

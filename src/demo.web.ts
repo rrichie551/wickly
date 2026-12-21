@@ -1,7 +1,7 @@
 // Browser preview and test harness: ?demo=<screen> opens a screen with sample data, so layout
 // tests and store screenshots can reach every screen directly. Without ?demo the app runs
 // normally (onboarding first, real storage).
-import { Asset } from 'expo-asset';
+import { SAMPLE_URI } from './ui/imageSource';
 import { SAMPLE_ANALYSIS } from '../shared/sample';
 import type { Analysis } from '../shared/analysis';
 import type { Read } from './core/history';
@@ -11,7 +11,7 @@ import { setPreviewPro } from './purchases/index.web';
 const DAY = 86_400_000;
 
 function sampleReads(n: number, now: number): Read[] {
-  const uri = Asset.fromModule(require('../assets/sample-chart.png')).uri;
+  const uri = SAMPLE_URI;
   const variants: Partial<Analysis>[] = [
     {},
     { title: 'BTC/USD · 4h', trend: 'sideways', patterns: [{ name: 'Rectangle range', lessonId: 'rectangle-range', confidence: 'medium', where: 'The whole chart', explain: '' }] },
@@ -53,7 +53,7 @@ export function loadDemo(): InitialState | undefined {
     case 'result': stack.push({ name: 'home' }); route = { name: 'result', id: 'demo0', fresh: q.get('fresh') !== '0' }; break;
     case 'reading':
       stack.push({ name: 'home' });
-      route = { name: 'reading', image: { uri: Asset.fromModule(require('../assets/sample-chart.png')).uri, base64: '', width: 1200, height: 900, mime: 'image/jpeg' } };
+      route = { name: 'reading', image: { uri: SAMPLE_URI, base64: '', width: 1200, height: 900, mime: 'image/jpeg' } };
       break;
     case 'paywall': stack.push({ name: 'home' }); route = { name: 'paywall', reason: (q.get('reason') as PaywallReason) ?? 'upgrade' }; break;
     case 'settings': stack.push({ name: 'home' }); route = { name: 'settings' }; break;

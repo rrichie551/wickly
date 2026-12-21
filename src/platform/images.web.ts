@@ -1,5 +1,5 @@
 // Browser preview: the picker opens a file chooser; images are kept as data URIs.
-import { Asset } from 'expo-asset';
+import { SAMPLE_URI } from '../ui/imageSource';
 import * as ImagePicker from 'expo-image-picker';
 import { ImageManipulator, SaveFormat } from 'expo-image-manipulator';
 
@@ -19,10 +19,7 @@ export async function prepare(uri: string, w: number, h: number): Promise<Picked
 
 export async function pickChart(source: Source): Promise<PickResult> {
   try {
-    if (source === 'sample') {
-      const a = Asset.fromModule(require('../../assets/sample-chart.png'));
-      return { ok: true, image: await prepare(a.uri, 1200, 900) };
-    }
+    if (source === 'sample') return { ok: true, image: { uri: SAMPLE_URI, base64: '', width: 1200, height: 900, mime: 'image/jpeg' } };
     const res = await ImagePicker.launchImageLibraryAsync({ mediaTypes: ['images'], quality: 1 });
     if (res.canceled || !res.assets?.[0]) return { ok: false, reason: 'cancelled' };
     const a = res.assets[0];
@@ -33,6 +30,7 @@ export async function pickChart(source: Source): Promise<PickResult> {
 }
 
 export async function keepImage(_id: string, image: Picked): Promise<string> {
+  if (image.uri === SAMPLE_URI) return SAMPLE_URI;
   // A small copy keeps browser storage from filling up.
   try {
     const small = await prepare(image.uri, image.width, image.height);

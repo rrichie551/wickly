@@ -6,6 +6,7 @@ import { TREND_WORD } from '../../shared/analysis';
 import type { Read } from '../core/history';
 import { relativeDay } from '../core/history';
 import { Chip } from './kit';
+import { imageSource } from './imageSource';
 import { Icon, type IconName } from './Icon';
 import { colors, fonts, radius, space, text } from './theme';
 
@@ -49,7 +50,7 @@ export function ReadImage({ uri, width, height, levels, testID }: { uri: string;
   const tagTops = spreadTags(sorted.map((l) => l.y * h - 11), 24, Math.max(0, h - 24));
   return (
     <View style={[ps.frame, { aspectRatio: Math.max(0.5, Math.min(2.4, ratio)) }]} testID={testID} onLayout={(e) => setH(e.nativeEvent.layout.height)}>
-      <Image source={{ uri }} style={StyleSheet.absoluteFill} resizeMode="cover" accessibilityLabel="Your chart" />
+      <Image source={imageSource(uri)} style={StyleSheet.absoluteFill} resizeMode="cover" accessibilityLabel="Your chart" />
       {h > 0 && sorted.map((l, i) => {
         const col = l.kind === 'resistance' ? colors.down : colors.up;
         return (
@@ -70,7 +71,7 @@ export function ReadRow({ read, onPress, testID }: { read: Read; onPress: () => 
   return (
     <Pressable onPress={onPress} testID={testID} accessibilityRole="button" accessibilityLabel={`${a.title}, ${relativeDay(read.createdAt)}`}
       style={({ pressed }) => [ps.readRow, pressed && { opacity: 0.7 }]}>
-      <Image source={{ uri: read.imageUri }} style={ps.thumb} />
+      <Image source={imageSource(read.imageUri)} style={ps.thumb} />
       <View style={{ flex: 1, minWidth: 0 }}>
         <Text style={ps.readTitle} numberOfLines={1}>{a.title || 'Chart'}</Text>
         <Text style={text.small} numberOfLines={1}>{TREND_WORD[a.trend]}{a.patterns[0] ? ` · ${a.patterns[0].name}` : ''} · {relativeDay(read.createdAt)}</Text>

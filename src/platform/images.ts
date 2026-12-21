@@ -1,6 +1,6 @@
 // Getting a chart into the app: camera, photo library or the built-in sample. Every image is
 // cropped by the user (the picker's editor), then shrunk to a JPEG the AI reads well.
-import { Asset } from 'expo-asset';
+import { SAMPLE_URI } from '../ui/imageSource';
 import * as ImagePicker from 'expo-image-picker';
 import { ImageManipulator, SaveFormat } from 'expo-image-manipulator';
 import * as FS from 'expo-file-system/legacy';
@@ -22,11 +22,7 @@ export async function prepare(uri: string, w: number, h: number): Promise<Picked
 
 export async function pickChart(source: Source): Promise<PickResult> {
   try {
-    if (source === 'sample') {
-      const a = Asset.fromModule(require('../../assets/sample-chart.png'));
-      await a.downloadAsync();
-      return { ok: true, image: await prepare(a.localUri ?? a.uri, a.width ?? 1200, a.height ?? 900) };
-    }
+    if (source === 'sample') return { ok: true, image: { uri: SAMPLE_URI, base64: '', width: 1200, height: 900, mime: 'image/jpeg' } };
     // The photo library opens the system picker, which needs no permission. The camera does.
     if (source === 'camera') {
       const perm = await ImagePicker.requestCameraPermissionsAsync();
@@ -46,6 +42,7 @@ const DIR = `${FS.documentDirectory ?? ''}reads/`;
 
 /** Copies a read's image into the app's own folder so history survives cache clean-ups. */
 export async function keepImage(id: string, image: Picked): Promise<string> {
+  if (image.uri === SAMPLE_URI) return SAMPLE_URI;
   try {
     await FS.makeDirectoryAsync(DIR, { intermediates: true }).catch(() => undefined);
     const to = `${DIR}${id}.jpg`;
