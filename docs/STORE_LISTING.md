@@ -51,9 +51,9 @@ Apple guideline 2.3.10: the App Store description must not mention other platfor
 ```
 Wickly reads price charts and explains them in plain English, so you can learn technical analysis one real chart at a time.
 
-Point your camera at a chart on any screen, or upload a screenshot. Crop it, tap Scan, and Wickly explains what you are looking at. No chart handy? Tap "Try a sample chart" to see how it works.
+Point your camera at a chart on any screen, or upload a screenshot. Crop it, and Wickly explains what you are looking at. No chart handy? Try the sample chart to see a full read.
 
-WHAT A SCAN EXPLAINS
+WHAT A READ EXPLAINS
 • What the chart shows, including the ticker and timeframe when they are visible
 • The trend so far: up, down or sideways, and how strong it looks
 • Chart patterns it spots, with a confidence level and where they sit on the chart
@@ -61,20 +61,20 @@ WHAT A SCAN EXPLAINS
 • Visible indicators explained: RSI, MACD, moving averages and volume
 • What traders often watch next: two-sided "if this, then that" notes, each linked to a lesson so you understand the idea behind it
 
-If the photo is not a chart, Wickly tells you and does not use up a scan.
+If the photo is not a chart, Wickly tells you and does not use up a read.
 
 LEARN
 A library of 24 chart patterns and candlesticks, each with clear illustrations: what it looks like, what traders say it may signal, how often it fails, and the mistakes beginners make. Head and shoulders, double tops and bottoms, flags, wedges, triangles, cup and handle, hammers, engulfing candles, dojis, gaps and more.
 
 PRACTICE
-Play "Spot the pattern" with illustrated charts. Build a streak and train your eye.
+Play "Spot the pattern" with illustrated charts. Train your eye in quick rounds.
 
 HISTORY, KEPT PRIVATE
-Your past scans are saved on your device only. No account, no ads, no tracking.
+Your past reads are saved on your device only. No account, no ads, no tracking.
 
 FREE AND PRO
-Free: 1 AI scan, 8 pattern lessons and one practice round a day.
-Wickly Pro: up to 40 AI scans a day, all 24 lessons and unlimited practice.
+Free: 1 AI read, 8 pattern lessons and one practice round a day.
+Wickly Pro: up to 40 AI reads a day, all 24 lessons and unlimited practice.
 • Weekly: $9.99 a week
 • 6 months: $49.99 every 6 months
 There is no free trial. Prices are in US dollars and may differ in your country.
@@ -82,7 +82,7 @@ There is no free trial. Prices are in US dollars and may differ in your country.
 Payment is charged to your Apple Account when you confirm the purchase. Your subscription renews automatically unless you turn it off at least 24 hours before the end of the current period. Your account is charged for the renewal within 24 hours before the current period ends. You can manage or cancel your subscription in your Apple Account settings.
 
 HOW YOUR CHARTS ARE HANDLED
-To read a chart, Wickly sends the image to its AI provider (Google Gemini or OpenAI) to create your explanation. Wickly does not store your chart images on its servers. Your scan history stays on your device.
+To read a chart, Wickly sends the image to its AI provider (Google Gemini or OpenAI) to create your explanation. Wickly does not store your chart images on its servers. Your read history stays on your device.
 
 IMPORTANT
 Wickly is an educational tool. It does not connect to brokers, does not place trades and does not give buy, sell or hold recommendations or price targets. AI can misread a chart, so always check what you see. Educational only. Not financial advice.
@@ -128,13 +128,13 @@ Apple updated the age rating questionnaire in 2025 (new 13+, 16+ and 18+ tiers a
 |---|---|
 | Parental controls / age assurance in the app | No |
 | Unrestricted web access (in-app browser to any site) | No. Links open only to our own terms, privacy and support pages |
-| User-generated content shared with other users | No. Scans stay on the device and are never shown to other users |
+| User-generated content shared with other users | No. Reads stay on the device and are never shown to other users |
 | Messaging or chat with other people | No |
 | Advertising | No |
 | Medical or wellness topics | None |
 | Violence, horror, sexual content, nudity, profanity, crude humor | None |
 | Alcohol, tobacco, drugs | None |
-| Simulated gambling | None. The practice quiz has streaks only, no wagers, coins or prizes |
+| Simulated gambling | None. The practice quiz shows a score only, no wagers, coins or prizes |
 | Real-money gambling, contests, loot boxes | No |
 | Mature or suggestive themes | None |
 
@@ -152,26 +152,26 @@ What the app does NOT do:
 So we believe guideline 3.2.1(viii) (trading and investing apps from licensed institutions) does not apply. We chose the Education category for this reason.
 
 What it does:
-1. Scan: the user photographs a chart on a screen or uploads a screenshot. An AI vision model explains the trend, chart patterns (with a confidence level), support and resistance lines drawn on the image, and visible indicators (RSI, MACD, moving averages, volume). A "What traders often watch next" section gives two-sided, conditional notes, each linked to a lesson. Every result shows "Educational only. Not financial advice." If the image is not a chart, the app says so and does not use up a scan.
+1. Read: the user photographs a chart on a screen or uploads a screenshot. An AI vision model explains the trend, chart patterns (with a confidence level), support and resistance lines drawn on the image, and visible indicators (RSI, MACD, moving averages, volume). A "What traders often watch next" section gives two-sided, conditional notes, each linked to a lesson. Every result shows "Educational only. Not financial advice." If the image is not a chart, the app says so and does not use up a read.
 2. Learn: 24 original, illustrated lessons on chart patterns and candlesticks, including how often each pattern fails and common mistakes.
-3. Practice: an original "Spot the pattern" quiz with streaks.
-4. History: past scans saved on the device only.
+3. Practice: an original "Spot the pattern" quiz in quick rounds.
+4. History: past reads saved on the device only.
 
 How to review without a chart and without paying:
-On the Scan screen, tap "Try a sample chart". It runs a full scan on a built-in sample chart. It works without camera access, without an account and without a purchase, and it does not use up the free scan.
+On the Read screen, tap "Read a chart", then "Try the sample chart". It shows a full read of a built-in demo chart (a prepared example, so every part of a result can be seen without a camera, an account or a purchase), and it does not use up the free read. Reading your own chart or screenshot sends it to the AI and uses the one free read; after that, the paywall appears. Sandbox purchases unlock Pro.
 
 No login is needed. There is no account system.
 
-In-app purchases: Wickly Pro is an auto-renewable subscription (weekly $9.99, or 6 months $49.99) in one subscription group, sold through StoreKit via RevenueCat. The paywall shows the billed price and period, auto-renewal terms, Restore Purchases, and links to the Terms of Use and Privacy Policy. Free users get 1 AI scan, 8 lessons and one practice round a day.
+In-app purchases: Wickly Pro is an auto-renewable subscription (weekly $9.99, or 6 months $49.99) in one subscription group, sold through StoreKit via RevenueCat. The paywall shows the billed price and period, auto-renewal terms, Restore Purchases, and links to the Terms of Use and Privacy Policy. Free users get 1 AI read, 8 lessons and one practice round a day.
 
-Privacy and AI: before the first scan, the app tells the user that the chart image is sent to our AI provider (Google Gemini or OpenAI) to be analyzed, and asks for permission. Images are not stored on our servers. There are no ads and no tracking SDKs, and the app does not use App Tracking Transparency.
+Privacy and AI: before the first read, the app tells the user that the chart image is sent to our AI provider (Google Gemini or OpenAI) to be analyzed, and asks for permission. Images are not stored on our servers. There are no ads and no tracking SDKs, and the app does not use App Tracking Transparency.
 
 Original work (guideline 4.3): the lessons, illustrations, quiz and explanation format were written and designed for Wickly.
 
 Contact: [owner name], [email], [phone]
 ```
 
-Note for the owner: the line "asks for permission" must be true before you submit. Apple's guideline 5.1.2(i) (updated November 2025) asks apps to clearly disclose when personal data is shared with third-party AI and to get explicit permission first. If the app does not yet show a one-time consent screen before the first scan, add one (see the Concerns list at the end of this file).
+Note for the owner: the line "asks for permission" must be true before you submit. Apple's guideline 5.1.2(i) (updated November 2025) asks apps to clearly disclose when personal data is shared with third-party AI and to get explicit permission first. If the app does not yet show a one-time consent screen before the first read, add one (see the Concerns list at the end of this file).
 
 ### App Privacy ("nutrition label") answers
 
@@ -214,7 +214,7 @@ Count: 17 of 30 (fits)
 - Description (limit 45):
 
 ```
-Up to 40 scans a day, all lessons, practice
+Up to 40 reads a day, all lessons, practice
 ```
 Count: 43 of 45 (fits)
 
@@ -232,11 +232,11 @@ Count: 19 of 30 (fits)
 - Description (limit 45):
 
 ```
-6 months of Pro: 40 scans a day, all lessons
+6 months of Pro: 40 reads a day, all lessons
 ```
 Count: 44 of 45 (fits)
 
-Use "up to 40 scans a day" in store copy rather than "unlimited scans". The fair-use cap means "unlimited" would not be fully true, and a reviewer or user could call it misleading. In the app, "Unlimited practice" is fine because practice has no cap.
+Use "up to 40 reads a day" in store copy rather than "unlimited reads". The fair-use cap means "unlimited" would not be fully true, and a reviewer or user could call it misleading. In the app, "Unlimited practice" is fine because practice has no cap.
 
 ---
 
@@ -263,9 +263,9 @@ The Play version does not mention iPhone or the App Store. Google's metadata pol
 ```
 Wickly reads price charts and explains them in plain English, so you can learn technical analysis one real chart at a time.
 
-Point your camera at a chart on any screen, or upload a screenshot. Crop it, tap Scan, and Wickly explains what you are looking at. No chart handy? Tap "Try a sample chart" to see how it works.
+Point your camera at a chart on any screen, or upload a screenshot. Crop it, and Wickly explains what you are looking at. No chart handy? Try the sample chart to see a full read.
 
-WHAT A SCAN EXPLAINS
+WHAT A READ EXPLAINS
 • What the chart shows, including the ticker and timeframe when they are visible
 • The trend so far: up, down or sideways, and how strong it looks
 • Chart patterns it spots, with a confidence level and where they sit on the chart
@@ -273,20 +273,20 @@ WHAT A SCAN EXPLAINS
 • Visible indicators explained: RSI, MACD, moving averages and volume
 • What traders often watch next: two-sided "if this, then that" notes, each linked to a lesson so you understand the idea behind it
 
-If the photo is not a chart, Wickly tells you and does not use up a scan.
+If the photo is not a chart, Wickly tells you and does not use up a read.
 
 LEARN
 A library of 24 chart patterns and candlesticks, each with clear illustrations: what it looks like, what traders say it may signal, how often it fails, and the mistakes beginners make. Head and shoulders, double tops and bottoms, flags, wedges, triangles, cup and handle, hammers, engulfing candles, dojis, gaps and more.
 
 PRACTICE
-Play "Spot the pattern" with illustrated charts. Build a streak and train your eye.
+Play "Spot the pattern" with illustrated charts. Train your eye in quick rounds.
 
 HISTORY, KEPT PRIVATE
-Your past scans are saved on your device only. No account, no ads, no tracking.
+Your past reads are saved on your device only. No account, no ads, no tracking.
 
 FREE AND PRO
-Free: 1 AI scan, 8 pattern lessons and one practice round a day.
-Wickly Pro: up to 40 AI scans a day, all 24 lessons and unlimited practice.
+Free: 1 AI read, 8 pattern lessons and one practice round a day.
+Wickly Pro: up to 40 AI reads a day, all 24 lessons and unlimited practice.
 • Weekly: $9.99 a week
 • 6 months: $49.99 every 6 months
 There is no free trial. Prices are in US dollars and may differ in your country.
@@ -294,7 +294,7 @@ There is no free trial. Prices are in US dollars and may differ in your country.
 Subscriptions are billed through Google Play and renew automatically until you cancel. You can cancel any time in the Google Play app under Payments & subscriptions. Cancelling stops the next renewal; you keep Pro until the end of the period you paid for.
 
 HOW YOUR CHARTS ARE HANDLED
-To read a chart, Wickly sends the image to its AI provider (Google Gemini or OpenAI) to create your explanation. Wickly does not store your chart images on its servers. Your scan history stays on your device.
+To read a chart, Wickly sends the image to its AI provider (Google Gemini or OpenAI) to create your explanation. Wickly does not store your chart images on its servers. Your read history stays on your device.
 
 IMPORTANT
 Wickly is an educational tool. It does not connect to brokers, does not place trades and does not give buy, sell or hold recommendations or price targets. AI can misread a chart, so always check what you see. Educational only. Not financial advice.
@@ -313,7 +313,7 @@ Count: 2568 of 4000 (fits) (with `{DOMAIN}` as written)
 
 - Category to choose: "Reference, News, or Educational".
 - Violence, fear, sexuality, language, controlled substances, crude humor: No to all.
-- Gambling or simulated gambling: No. The quiz has streaks only, no wagers or prizes.
+- Gambling or simulated gambling: No. The quiz shows a score only, no wagers or prizes.
 - Users can interact or exchange content with each other: No.
 - Shares the user's location with others: No.
 - Digital purchases: Yes (subscriptions).
@@ -333,13 +333,13 @@ Other App content declarations in Play Console:
 |---|---|
 | Does your app collect or share any of the required user data types? | Yes |
 | Is all user data encrypted in transit? | Yes (HTTPS to our server and to the AI provider) |
-| Do you provide a way for users to request that their data is deleted? | The app has no accounts and keeps no user data on our server. Scan history is on the device and can be cleared in Settings, or by uninstalling. Answer according to the form's options; account deletion rules do not apply because there is no account creation. |
+| Do you provide a way for users to request that their data is deleted? | The app has no accounts and keeps no user data on our server. Read history is on the device and can be cleared in Settings, or by uninstalling. Answer according to the form's options; account deletion rules do not apply because there is no account creation. |
 
 Data types:
 
 | Data type | Collected | Shared | Ephemeral? | Required or optional | Purpose |
 |---|---|---|---|---|---|
-| Photos and videos > Photos (the chart image) | Yes | No (the AI provider processes it on our behalf as a service provider, which Google does not count as sharing) | Mark "processed ephemerally" only if both our server and the AI provider keep it in memory only and no longer than needed. If the provider keeps request logs, answer No. | Required (a scan cannot work without the image) | App functionality |
+| Photos and videos > Photos (the chart image) | Yes | No (the AI provider processes it on our behalf as a service provider, which Google does not count as sharing) | Mark "processed ephemerally" only if both our server and the AI provider keep it in memory only and no longer than needed. If the provider keeps request logs, answer No. | Required (a read cannot work without the image) | App functionality |
 | Financial info > Purchase history (via Google Play Billing and RevenueCat) | Yes | No | No | Required for subscribers | App functionality |
 | Device or other IDs (RevenueCat's random anonymous app user ID) | Check RevenueCat's current Data safety guide; declare if it applies | No | No | Required | App functionality |
 | Location, personal info, messages, contacts, app activity, web browsing, app info and performance, health, audio, files, calendar | Not collected | | | | |
@@ -355,7 +355,7 @@ Create one subscription with two base plans, or two subscriptions. One subscript
 - Benefits (up to 4, limit 40 each):
 
 ```
-Up to 40 AI chart scans a day
+Up to 40 AI chart reads a day
 ```
 Count: 29 of 40 (fits)
 
@@ -377,7 +377,7 @@ Count: 34 of 40 (fits)
 - Description (limit 80):
 
 ```
-More scans and all 24 lessons. Educational only. Not financial advice.
+More reads and all 24 lessons. Educational only. Not financial advice.
 ```
 Count: 70 of 80 (fits)
 
@@ -385,12 +385,12 @@ Count: 70 of 80 (fits)
 
 ## Part 3. Screenshot captions (both stores)
 
-Format per screenshot: two short title lines (about 4 words each), then one subtitle line. Use the same set on both stores. Every screenshot must show the real app, and any chart shown must be a real scan result, not a mocked-up "perfect" one. Put "Educational only. Not financial advice." in small text on screenshots 2 and 3, where results appear.
+Format per screenshot: two short title lines (about 4 words each), then one subtitle line. Use the same set on both stores. Every screenshot must show the real app, and any chart shown must be a real read result, not a mocked-up "perfect" one. Put "Educational only. Not financial advice." in small text on screenshots 2 and 3, where results appear.
 
-1. Scan home
+1. Read home
    - Line 1: Snap any chart
    - Line 2: Get a clear read
-   - Subtitle: Photo or screenshot. Crop, tap Scan, done.
+   - Subtitle: A photo or a screenshot is all it takes.
 
 2. Result with lines drawn on the chart
    - Line 1: See the levels
@@ -409,20 +409,20 @@ Format per screenshot: two short title lines (about 4 words each), then one subt
 
 5. Practice quiz
    - Line 1: Spot the pattern
-   - Line 2: Build your streak
+   - Line 2: In two minutes
    - Subtitle: Quick quizzes that train your eye.
 
 6. History, private
-   - Line 1: Your scans
+   - Line 1: Your reads
    - Line 2: Stay on your phone
    - Subtitle: No account. No ads. No tracking.
 
 ---
 
-## Concerns to resolve before submitting
+## Status of the earlier concerns
 
-1. **AI consent screen (Apple 5.1.2(i)).** Show a one-time screen before the first scan that names the AI provider and asks permission to send the image. The App Review notes above say this exists.
-2. **"Report this result" (Google Play generative AI policy).** Add an in-app way to flag a bad or offensive result.
-3. **Fair-use cap.** Keep "up to 40 scans a day" in all copy. Do not write "unlimited scans" anywhere a user pays.
-4. **Privacy label accuracy.** Check RevenueCat's current App Privacy and Data safety guides and the AI provider's data retention terms, then adjust the two tables above if they differ.
-5. **Weekly price with no trial.** This is allowed, but reviewers look closely at weekly subscriptions. Make sure the paywall shows the billed amount most prominently, has a visible close or "continue free" path if the free scan is still unused, and has Restore Purchases plus Terms and Privacy links.
+1. **AI consent screen (Apple 5.1.2(i)).** Built. Before the first read of the user's own chart, a one-time sheet names the AI provider and asks to continue ("Continue" / "Not now"). The sample chart sends nothing, so it needs no consent.
+2. **"Report this result" (Google Play generative AI policy).** Built. A flag button on every read opens four reasons; the report goes to the server without the image.
+3. **Fair-use cap.** Done. The app and paywall say "up to 40 reads a day". Practice is the only thing called unlimited.
+4. **Privacy label accuracy.** Still yours to check: compare the tables above with RevenueCat's current App Privacy and Data safety guides and the AI provider's retention terms (Gemini paid tier).
+5. **Weekly price with no trial.** The paywall shows the billed amount and period first, has a close button from the first second, Restore, Terms (Apple's EULA on iOS) and Privacy. The sample chart keeps working without paying.

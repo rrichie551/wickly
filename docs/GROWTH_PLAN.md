@@ -8,7 +8,7 @@ The app we are modeled on grew almost entirely on TikTok, and its best ad was si
 
 ## Rules we never break
 
-1. Education, not trading. We say "reads", "explains", "learn", "understand". We never say predicts, signals, never miss a trade, beat the market, profit, winning trades, or buy now. We never claim the app is accurate, and we never show a scan followed by "and then it went up 40%".
+1. Education, not trading. We say "reads", "explains", "learn", "understand". We never say predicts, signals, never miss a trade, beat the market, profit, winning trades, or buy now. We never claim the app is accurate, and we never show a read followed by "and then it went up 40%".
 2. Every video ends with on-screen text: "Educational only. Not financial advice."
 3. Real results only. Never edit or fake an AI result, a review, a download count or a rating. Social proof appears only when it is real (for example "4.7 stars on the App Store" once that is true, with the number taken from the store).
 4. Anyone we pay or share revenue with discloses it (#ad, the platform's paid partnership label). See `marketing/creator-outreach.md`.
@@ -18,7 +18,7 @@ The app we are modeled on grew almost entirely on TikTok, and its best ad was si
 
 Do all of this before launch day. Most of it is free.
 
-- **Store listings**: paste copy from `docs/STORE_LISTING.md`. Make sure the app has the AI consent screen and "Try a sample chart".
+- **Store listings**: paste copy from `docs/STORE_LISTING.md`. Make sure the app has the AI consent screen and "Try the sample chart".
 - **Google Play testing gate**: new personal Play developer accounts must run a closed test with at least 12 testers for 14 days in a row before production access. Start this first, because it is the longest step. Testers can be friends, family, or people from r/AlphaAndBetaUsers.
 - **Free attribution, no tracking SDK**:
   - App Store Connect campaign links: add `?pt=YOUR_PROVIDER_ID&ct=tiktok-a1&mt=8` style tokens to the App Store URL. Use a different `ct` per account and per platform (`tt1`, `tt2`, `ig1`, `yt1`, `seo`, `reddit`, `creator-name`). App Analytics shows downloads and proceeds by campaign for users who share analytics.
@@ -28,7 +28,7 @@ Do all of this before launch day. Most of it is free.
 - **RevenueCat dashboard**: turn on the charts for Revenue, Initial conversion, Conversion to paying, Active subscriptions and Churn. These are your scoreboard.
 - **Social accounts**: 2 TikTok accounts, 1 Instagram, 1 YouTube channel. Suggested names: `wickly.app` (brand) and `learncharts.withwickly` (education). Bio: "AI reads your chart and explains it. Learn patterns. Educational only." plus the `/get` link. Each account posts its own edits, not identical copies, so it isn't flagged as unoriginal.
 - **Website**: launch the pattern pages from `marketing/seo-plan.md` (start with 8, add the rest over the weeks). Verify the site in Google Search Console and Bing Webmaster Tools.
-- **Content bank**: record 15 screen recordings of real scans before launch. Use charts you are allowed to show, with any watermark left on.
+- **Content bank**: record 15 screen recordings of real reads before launch. Use charts you are allowed to show, with any watermark left on.
 
 ## Daily routine (about 90 minutes)
 
@@ -55,14 +55,14 @@ Targets are starting guesses to calibrate against. Replace them with your own ba
 | Profile visits / views | Platform analytics | Above 1% |
 | Link taps to installs | Campaign tokens, `/get` page | Above 30% |
 | Store page conversion (page views to downloads) | App Store Connect, Play Console | Above 25% |
-| Installs that start a scan | In-app count or RevenueCat events | Above 70% |
+| Installs that start a read | In-app count or RevenueCat events | Above 70% |
 | Paywall views to purchase | RevenueCat | 4% to 10% |
 | Installs to paid | RevenueCat "Initial conversion" | 2% to 6% |
 | Weekly vs 6-month mix | RevenueCat | Track only. Do not push one with false urgency |
 | Refund and churn rate | App Store Connect, Play Console, RevenueCat | Watch for spikes after a video goes viral |
 | Organic search clicks | Google Search Console | Any by week 4, growing weekly after |
 
-If a number is far below target, fix that step first. Many views but few profile visits: the video doesn't make people curious. Many installs but few purchases: onboarding and the free scan are not showing the value.
+If a number is far below target, fix that step first. Many views but few profile visits: the video doesn't make people curious. Many installs but few purchases: onboarding and the free read are not showing the value.
 
 ## Week by week
 
@@ -80,13 +80,13 @@ If a number is far below target, fix that step first. Many views but few profile
 ### Week 3: comments become content
 - Answer the best comment questions with reply videos ("Replying to @...: what does RSI 70 mean?").
 - Start creator outreach: 10 messages this week to small finance-education creators.
-- Test the onboarding: is the free scan used in the first minute? If not, make "Scan a chart" or "Try a sample chart" the first button.
+- Test the onboarding: is the free read used in the first minute? If not, make "Read a chart" or "Try the sample chart" the first button.
 - Goal: one video over 10K views.
 
 ### Week 4: first review
 - Weekly review: which account, platform and hook type brings installs that pay (use the `ct` tokens, not just views)?
 - Drop the weakest account or format. Move that time to the best one.
-- Show the native rating prompt (StoreKit `requestReview`, Play In-App Review API) after a successful scan. Never reward ratings, and never use a filter screen that sends only happy users to the store.
+- Show the native rating prompt (StoreKit `requestReview`, Play In-App Review API) after a successful read. Never reward ratings, and never use a filter screen that sends only happy users to the store.
 - Goal: paywall view to purchase rate known and above 4%.
 
 ### Week 5: series and saves
@@ -96,13 +96,13 @@ If a number is far below target, fix that step first. Many views but few profile
 - Goal: 3 videos over 10K views this week.
 
 ### Week 6: trends and seasons
-- Use what people already watch (a big market day, earnings week, a popular stock). Scan its chart and explain it neutrally, both sides. Never say what will happen next.
+- Use what people already watch (a big market day, earnings week, a popular stock). Read its chart and explain it neutrally, both sides. Never say what will happen next.
 - Repost the 3 best old videos to Reels and Shorts if they were only on TikTok.
 - Goal: median views 2,000+.
 
 ### Week 7: improve conversion, not just reach
 - Paywall A/B test with RevenueCat Experiments (free on most plans; check yours): for example, copy that sells the outcome ("Read any chart in 10 seconds and know what to learn next") vs a feature list. Keep prices the same unless you mean to test price.
-- Add real social proof only if it exists (store rating, number of scans, a genuine user quote used with permission).
+- Add real social proof only if it exists (store rating, number of reads, a genuine user quote used with permission).
 - Goal: installs to paid at 3%+.
 
 ### Week 8: decide what to scale
@@ -131,7 +131,7 @@ This turns the model app's paid playbook into steps. Start only when you have at
 6. **Learning phase.** Do not touch settings for about 7 days after launch or after any big change.
 7. **Scaling.** Raise the budget by no more than 20% every 3 days, and only when revenue per day covers spend at your target return.
 8. **Creative pipeline.** Ads wear out (creative fatigue). Keep making 5 to 10 new organic videos a week. Promote the winners to ads every week, and pause ads whose cost per subscription rises for 3 days in a row.
-9. **Onboarding and paywall.** Sell the outcome in onboarding (what you will understand after one scan), show real social proof once it exists, and keep the hard paywall after the free scan. Test changes in RevenueCat Experiments, one at a time.
+9. **Onboarding and paywall.** Sell the outcome in onboarding (what you will understand after one read), show real social proof once it exists, and keep the hard paywall after the free read. Test changes in RevenueCat Experiments, one at a time.
 10. **Spark Ads with creators.** If a creator's organic video does well, ask for its authorization code and run it as a Spark Ad, with the paid partnership label on.
 
 ## Things not to do

@@ -54,3 +54,4 @@ server/.dev.vars
 .wrangler/
 tools/node_modules
 e2e/node_modules
+dist-web-api/

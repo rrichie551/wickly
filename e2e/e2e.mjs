@@ -78,8 +78,16 @@ try {
 
   await tap('home-read');
   await tap('choose-sample');
+  await page.waitForSelector('[data-testid="result-summary"]', { timeout: 10000 });
+  if ((apiLog.join('').match(/analyze image=/g) ?? []).length !== 1) throw new Error('the sample read was sent to the API');
+  ok('sample chart reads for free without calling the API');
+  await tap('result-close');
+  await new Promise((r) => setTimeout(r, 500));
+
+  await tap('home-read');
+  await tap('choose-library');
   await page.waitForSelector('[data-testid="paywall"]');
-  ok('second read opens the paywall without uploading');
+  ok('second read of your own chart opens the paywall without uploading');
   await tap('paywall-close');
   await page.waitForSelector('[data-testid="home"]');
   ok('paywall closes with one tap');

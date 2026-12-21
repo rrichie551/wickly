@@ -28,8 +28,8 @@ Wickly reads a photo or screenshot of a price chart and explains it: the trend, 
 
 - **Topics**: Education, Artificial Intelligence, iOS, Android
 - **Links**: `{DOMAIN}/get?ref=producthunt`
-- **Gallery** (5 images, real app only): scan screen, result with lines, patterns and "what traders watch", learn library, practice quiz. Plus the 30-second demo video (script 1 from `short-video-scripts.md`).
-- **Pricing**: Freemium (1 free AI scan, 8 free lessons, daily practice round).
+- **Gallery** (5 images, real app only): Read screen, result with lines, patterns and "what traders watch", learn library, practice quiz. Plus the 30-second demo video (script 1 from `short-video-scripts.md`).
+- **Pricing**: Freemium (1 free AI read, 8 free lessons, daily practice round).
 
 **Maker's first comment**:
 
@@ -51,7 +51,7 @@ What it is not: it does not connect to brokers, does not trade, and does not tel
 
 Privacy: no account, no ads, no tracking. Chart images go to the AI provider to be read and are not stored on our servers; your history stays on your phone.
 
-You can try it without a chart: tap "Try a sample chart" on the first screen.
+You can try it without a chart: tap "Try the sample chart" on the first screen.
 
 I would love feedback, especially on explanations that confused you. Educational only. Not financial advice.
 ```
@@ -94,7 +94,7 @@ What it is not: no broker connection, no trading, no buy or sell calls. It is a 
 
 Stack: Expo / React Native, a vision model for the reading, RevenueCat for subscriptions. No account, no ads, no tracking SDKs. History is stored on the device only.
 
-Pricing: 1 free scan, 8 free lessons and a daily practice round. Pro is a subscription. There is a "Try a sample chart" button if you want to see a full result first.
+Pricing: 1 free read, 8 free lessons and a daily practice round. Pro is a subscription. There is a "Try the sample chart" button if you want to see a full result first.
 
 Things I'd love feedback on:
 1. Is the first screen clear?
@@ -120,7 +120,7 @@ I'm the developer. Google Play requires new apps to run a closed test with at le
 
 The app: Wickly. You photograph a price chart and it explains the trend, patterns, support and resistance and indicators in plain English. It also has 24 illustrated pattern lessons and a quiz. It is an education app: no trading, no broker connection, no buy or sell calls.
 
-What I'd ask: install it, try a scan (there is a sample chart if you don't have one), and tell me one thing that confused you.
+What I'd ask: install it, try a read (there is a sample chart if you don't have one), and tell me one thing that confused you.
 
 Testers get Pro free during the test. I'll send the opt-in link by DM to anyone who comments.
 ```
@@ -142,7 +142,7 @@ Body:
 ```
 Developer here. Wickly reads a photo or screenshot of a chart and explains the trend, patterns (with a confidence level), support and resistance lines drawn on the image, and indicators like RSI and MACD. It also has 24 illustrated lessons, including how often each pattern fails, and a "Spot the pattern" quiz.
 
-Free: 1 AI scan, 8 lessons, one practice round a day. Pro is a subscription (weekly or 6 months, no trial). No account, no ads, no tracking.
+Free: 1 AI read, 8 lessons, one practice round a day. Pro is a subscription (weekly or 6 months, no trial). No account, no ads, no tracking.
 
 It is an education tool only. It does not trade or tell you what to buy.
 
@@ -225,7 +225,7 @@ Every one of the 24 lessons in Wickly does. Educational only.
 ```
 I tried to make my chart app read a photo of my pizza.
 
-It said "this doesn't look like a price chart" and didn't use up a scan.
+It said "this doesn't look like a price chart" and didn't use up a read.
 
 Good. An app that finds patterns in pizza would find patterns anywhere.
 ```
@@ -280,10 +280,10 @@ The plan for the first 8 weeks:
 - Small finance-education creators on revenue share, no upfront pay, with proper #ad disclosure.
 - Free attribution with App Store campaign links and Play referrer links, no tracking SDK.
 
-Pricing: 1 free scan, then a hard paywall. Weekly or 6-month subscription, no trial.
+Pricing: 1 free read, then a hard paywall. Weekly or 6-month subscription, no trial.
 
 Things I'm unsure about and would love opinions on:
-1. Hard paywall after one free scan vs a few free scans.
+1. Hard paywall after one free read vs a few free reads.
 2. Whether a weekly plan scares off the learning crowd.
 3. How to stay clearly on the "education" side of platform rules for financial content.
 

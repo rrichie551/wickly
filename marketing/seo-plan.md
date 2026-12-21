@@ -158,7 +158,7 @@ Free links (no buying links, ever):
 The idea: a small web page where anyone can upload one chart screenshot and get a short read, as a taste of the app. It is shareable, it earns links, and it targets "AI chart reader" style searches.
 
 What it shows:
-- The trend (up, down or sideways) and one pattern it spots, with the area highlighted.
+- The trend (up, down or sideways) and one pattern it spots, with where on the chart it sits.
 - A blurred preview of the rest ("Support and resistance lines, indicators and what traders watch next are in the app"), with the app badges.
 - "Educational only. Not financial advice." on the result.
 

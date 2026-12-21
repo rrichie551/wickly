@@ -46,6 +46,19 @@ describe('the main flow', () => {
     expect(String(score.props.children.join(''))).toMatch(/^[0-5] of 5$/);
   });
 
+  it('lets anyone try the sample chart for free, with no notice and no read used', async () => {
+    await ui({ stack: [{ name: 'home' }], prefs, history: [] });
+    await fireEvent.press(await screen.findByTestId('home-read'));
+    await fireEvent.press(await screen.findByTestId('choose-sample'));
+    await screen.findByTestId('result-summary', {}, { timeout: 6000 });
+    expect(screen.queryByTestId('consent')).toBeNull();
+    expect(screen.queryByTestId('result-nudge')).toBeNull();
+    expect(screen.getByTestId('result-try-own')).toBeTruthy();
+    await fireEvent.press(screen.getByTestId('result-close'));
+    await screen.findByTestId('home');
+    expect(screen.getByText('1 free read')).toBeTruthy();
+  });
+
   it('cancelled consent does nothing', async () => {
     await ui({ stack: [{ name: 'home' }], prefs });
     await fireEvent.press(await screen.findByTestId('home-read'));
@@ -70,7 +83,7 @@ describe('the main flow', () => {
     expect(screen.getByText('1 free read')).toBeTruthy();
 
     await fireEvent.press(screen.getByTestId('home-read'));
-    await fireEvent.press(await screen.findByTestId('choose-sample'));
+    await fireEvent.press(await screen.findByTestId('choose-library'));
     // First read: a one-time note about the AI provider.
     await fireEvent.press(await screen.findByTestId('consent-ok'));
     await screen.findByTestId('reading', {}, { timeout: 3000 });

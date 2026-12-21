@@ -6,7 +6,7 @@ For TikTok, Instagram Reels and YouTube Shorts. Vertical 9:16, 12 to 35 seconds.
 
 ## Rules for every video
 
-1. **Real results only.** Record the app actually scanning the chart. Never edit, retype or fake what the AI says. If the app reads something other than what the script expects, post what it really says and adjust the on-screen text. That honesty is the point of the format.
+1. **Real results only.** Record the app actually reading the chart. Never edit, retype or fake what the AI says. If the app reads something other than what the script expects, post what it really says and adjust the on-screen text. That honesty is the point of the format.
 2. **No outcome reveals.** Do not show "what happened next" to suggest the app knew. Do not show profits, P&L, account balances or "I made $X".
 3. **Words to use**: reads, explains, spots, learn, understand, what traders watch. **Words never to use**: predicts, signals, calls, never miss, beat the market, guaranteed, easy money, buy now, sell now.
 4. **Every video ends** with a full-screen card for at least 1.5 seconds: **"Educational only. Not financial advice."** Also keep it in small text at the bottom of any frame showing a result.
@@ -27,7 +27,7 @@ These copy the format of the model app's best ad: a person simply using the app 
 
 ### 1. It drew the lines for me
 - Hook (0 to 2s), spoken and on screen: "I pointed my phone at this chart and it drew the support and resistance for me."
-- Shots: (1) Hand holds phone up to a monitor chart. (2) Tap Scan, loading animation. (3) Result screen: lines appear on the image. Slow zoom on the lines. (4) Scroll to the plain-English explanation of each level.
+- Shots: (1) Hand holds phone up to a monitor chart. (2) Tap Read a chart, the reading animation. (3) Result screen: lines appear on the image. Slow zoom on the lines. (4) Scroll to the plain-English explanation of each level.
 - On-screen text: "Support: where buyers often stepped in" / "Resistance: where sellers often showed up" / "Explained in plain English"
 - Caption: Wickly read this chart and drew the support and resistance lines on it, then explained why each one matters. Learn what you are looking at. Educational only. Not financial advice.
 - Hashtags: #supportandresistance #technicalanalysis #chartpatterns #learnontiktok
@@ -35,7 +35,7 @@ These copy the format of the model app's best ad: a person simply using the app 
 
 ### 2. "Is that an ascending triangle?"
 - Hook: "I thought this was an ascending triangle. So I asked the app."
-- Shots: (1) Chart with a flat top and rising lows on the monitor. (2) Snap photo, crop. (3) Result: pattern card with confidence level and the area highlighted. (4) Scroll to "What traders often watch next".
+- Shots: (1) Chart with a flat top and rising lows on the monitor. (2) Snap photo, crop. (3) Result: pattern card with its confidence level and where on the chart it sits. (4) Scroll to "What traders often watch next".
 - On-screen text: "Flat top + rising lows" / "Confidence: [as shown]" / "If price closes above the top line, many traders read that as..." / "If it falls back below the rising line..."
 - Caption: Ascending triangle: flat resistance, higher lows. Here is how the app reads it, both sides. Educational only. Not financial advice.
 - Hashtags: #ascendingtriangle #chartpatterns #technicalanalysis #learnontiktok
@@ -59,7 +59,7 @@ These copy the format of the model app's best ad: a person simply using the app 
 
 ### 5. Stuck in a box
 - Hook: "Price has bounced between the same two levels for weeks. The app named it."
-- Shots: (1) Chart moving sideways. (2) Scan. (3) Result: two horizontal lines, "sideways trend" label, "rectangle range" pattern card.
+- Shots: (1) Chart moving sideways. (2) Tap Read a chart. (3) Result: two level lines, "Sideways" label, "rectangle range" pattern card.
 - On-screen text: "Trend: sideways" / "Rectangle range" / "Top line and bottom line, both explained"
 - Caption: Not every chart is trending. Sometimes it is just a range, and that is useful to know too. Educational only. Not financial advice.
 - Hashtags: #rangetrading #supportandresistance #chartpatterns #learnontiktok
@@ -67,7 +67,7 @@ These copy the format of the model app's best ad: a person simply using the app 
 
 ### 6. The line it broke
 - Hook: "See this trendline? Price just closed through it. Here is how the app explains that."
-- Shots: (1) Chart with a clear rising trendline and a recent candle below it. (2) Scan. (3) Result: trendline drawn, "trendline break" noted. (4) Lesson link: false breaks.
+- Shots: (1) Chart with a clear rising trendline and a recent candle below it. (2) Tap Read a chart. (3) Result: "trendline break" named in the pattern card. (4) Lesson link: false breaks.
 - On-screen text: "Trendline break" / "Many traders wait for a close, not just a wick" / "Breaks can fail. Here is how often."
 - Caption: A trendline break is one of the first things traders learn to look for. It is also one of the most common fakeouts. Educational only. Not financial advice.
 - Hashtags: #trendline #technicalanalysis #chartpatterns #tradingeducation
@@ -75,7 +75,7 @@ These copy the format of the model app's best ad: a person simply using the app 
 
 ### 7. One candle swallowed the last
 - Hook: "One green candle completely covered the red one. The app knew the name."
-- Shots: (1) Close-up candlestick chart. (2) Scan. (3) Result: candle highlighted with "bullish engulfing". (4) Scroll to "how strong" and context notes.
+- Shots: (1) Close-up candlestick chart. (2) Tap Read a chart. (3) Result: pattern card names "bullish engulfing". (4) Scroll to "how strong" and context notes.
 - On-screen text: "Bullish engulfing" / "Body covers the previous body" / "Context matters: where it forms"
 - Caption: Bullish engulfing, found and explained. The app also tells you why location matters more than the candle itself. Educational only. Not financial advice.
 - Hashtags: #bullishengulfing #candlestickpatterns #technicalanalysis
@@ -83,7 +83,7 @@ These copy the format of the model app's best ad: a person simply using the app 
 
 ### 8. The red version
 - Hook: "Same idea, opposite color. Here is the bearish engulfing."
-- Shots: (1) Upload screenshot. (2) Result with the candle highlighted. (3) Two-sided "what traders watch".
+- Shots: (1) Upload screenshot. (2) Result: the pattern card names the candle. (3) Two-sided "what traders watch".
 - On-screen text: "Bearish engulfing" / "Often noticed after a run up" / "Not every one leads anywhere"
 - Caption: Bearish engulfing explained on a real chart, plus how often it fails. Educational only. Not financial advice.
 - Hashtags: #bearishengulfing #candlestickpatterns #learnontiktok
@@ -91,7 +91,7 @@ These copy the format of the model app's best ad: a person simply using the app 
 
 ### 9. Three candles, one story
 - Hook: "These three candles have a name. I did not know it until the app told me."
-- Shots: (1) Chart with a down candle, small candle, strong up candle. (2) Scan. (3) Result: "morning star" with the three candles boxed.
+- Shots: (1) Chart with a down candle, small candle, strong up candle. (2) Tap Read a chart. (3) Result: pattern card names "morning star".
 - On-screen text: "Morning star" / "Down, pause, up" / "Learn it in the library"
 - Caption: The morning star is a three-candle pattern. Here is how to recognize it and what traders say it may mean. Educational only. Not financial advice.
 - Hashtags: #morningstar #candlestickpatterns #technicalanalysis
@@ -107,7 +107,7 @@ These copy the format of the model app's best ad: a person simply using the app 
 
 ### 11. Why is there a hole in this chart?
 - Hook: "Why is there a hole in this chart? The app explained it."
-- Shots: (1) Chart with a visible gap. (2) Scan. (3) Result: gap area highlighted, explanation. (4) Lesson: types of gaps.
+- Shots: (1) Chart with a visible gap. (2) Tap Read a chart. (3) Result: the gap named in the pattern card, with its explanation. (4) Lesson: types of gaps.
 - On-screen text: "That is a gap" / "Price opened far from the last close" / "Some gaps fill, some do not"
 - Caption: Gaps happen when price opens far from where it closed. Here is what traders look at when they see one. Educational only. Not financial advice.
 - Hashtags: #gaps #technicalanalysis #stockmarketeducation #learnontiktok
@@ -115,23 +115,23 @@ These copy the format of the model app's best ad: a person simply using the app 
 
 ### 12. The slow U
 - Hook: "This chart looks like a bowl. Turns out that is a real pattern."
-- Shots: (1) Longer timeframe chart with a rounded base. (2) Scan. (3) Result: "rounding bottom" with the curve marked.
+- Shots: (1) Longer timeframe chart with a rounded base. (2) Tap Read a chart. (3) Result: pattern card names "rounding bottom".
 - On-screen text: "Rounding bottom" / "A slow change from falling to rising" / "Takes a long time to form"
 - Caption: A rounding bottom forms slowly, which is exactly why beginners miss it. Here is how the app reads it. Educational only. Not financial advice.
 - Hashtags: #roundingbottom #chartpatterns #technicalanalysis
 - End card (full screen, at least 1.5s): **Educational only. Not financial advice.**
 
-### 13. I tried to scan my pizza
+### 13. I tried to read my pizza
 - Hook: "I tried to make the chart app read my pizza."
-- Shots: (1) Phone pointed at a pizza (or a cat, or a plant). (2) Tap Scan. (3) Result: "This doesn't look like a price chart." and "No scan used". (4) Cut to a real chart, scan works.
-- On-screen text: "Not a chart. No scan used." / "OK, a real chart this time"
-- Caption: It will not invent patterns in your dinner. If the photo is not a chart, it tells you and does not use a scan. Educational only. Not financial advice.
+- Shots: (1) Phone pointed at a pizza (or a cat, or a plant). (2) Tap Read a chart. (3) Result: "This doesn't look like a price chart." and "No read used". (4) Cut to a real chart, read works.
+- On-screen text: "Not a chart. No read used." / "OK, a real chart this time"
+- Caption: It will not invent patterns in your dinner. If the photo is not a chart, it tells you and does not use a read. Educational only. Not financial advice.
 - Hashtags: #learnontiktok #techtok #chartpatterns #funny
 - End card (full screen, at least 1.5s): **Educational only. Not financial advice.**
 
 ### 14. What do the squiggly lines under the chart mean?
 - Hook: "What are those squiggly lines under the chart? I asked the app."
-- Shots: (1) Chart with RSI and MACD panels visible. (2) Scan. (3) Result: indicators section, RSI explained, MACD explained, volume explained.
+- Shots: (1) Chart with RSI and MACD panels visible. (2) Tap Read a chart. (3) Result: indicators section, RSI explained, MACD explained, volume explained.
 - On-screen text: "RSI: how stretched the recent moves are" / "MACD: momentum, shown as two lines" / "Volume: how much traded"
 - Caption: RSI, MACD and volume, explained from the chart you actually have open. Educational only. Not financial advice.
 - Hashtags: #rsi #macd #technicalanalysis #investingforbeginners
@@ -139,9 +139,9 @@ These copy the format of the model app's best ad: a person simply using the app 
 
 ### 15. No chart? Tap the sample
 - Hook: "Don't have a chart open? You can still try this."
-- Shots: (1) Open the app. (2) Tap "Try a sample chart". (3) Full result loads with lines and patterns. (4) Tap into a linked lesson.
-- On-screen text: "Try a sample chart" / "See a full read first" / "Then try your own"
-- Caption: Curious how it works? The sample chart shows a full read before you scan your own. Educational only. Not financial advice.
+- Shots: (1) Open the app. (2) Tap "Try the sample chart". (3) Full result loads with lines and patterns. (4) Tap into a linked lesson.
+- On-screen text: "Try the sample chart" / "See a full read first" / "Then try your own"
+- Caption: Curious how it works? The sample chart shows a full read before you read your own. Educational only. Not financial advice.
 - Hashtags: #learnontiktok #chartpatterns #appreview #techtok
 - End card (full screen, at least 1.5s): **Educational only. Not financial advice.**
 
@@ -255,7 +255,7 @@ Screen recording of the in-app "Spot the pattern" quiz. Pause before the answer 
 
 ### 28. Triangle quiz
 - Hook: "Ascending, descending or symmetrical? Comment before the answer."
-- Shots: (1) Quiz screen with an illustrated triangle. (2) 3-second countdown on screen. (3) Tap the answer, correct animation, streak goes up. (4) Quick explanation card.
+- Shots: (1) Quiz screen with an illustrated triangle. (2) 3-second countdown on screen. (3) Tap the answer, the right answer turns green. (4) Quick explanation card.
 - On-screen text: "Guess in the comments" / "3... 2... 1..." / "Answer: [as shown]" / "Flat top = ascending, flat bottom = descending, both sloping = symmetrical"
 - Caption: Three triangles, one quick rule. How did you do? Educational only. Not financial advice.
 - Hashtags: #chartpatterns #quiz #learnontiktok #ascendingtriangle
@@ -263,15 +263,15 @@ Screen recording of the in-app "Spot the pattern" quiz. Pause before the answer 
 
 ### 29. Candle quiz
 - Hook: "Hammer, doji or bullish engulfing? You have 3 seconds."
-- Shots: Same quiz format with a candlestick question. Show a streak counter.
+- Shots: Same quiz format with a candlestick question. End on the round score.
 - On-screen text: "Which candle is this?" / "Answer: [as shown]" / "Tip: look at the body first, then the wicks"
-- Caption: Train your eye one candle at a time. What is your streak? Educational only. Not financial advice.
+- Caption: Train your eye one candle at a time. What did you score? Educational only. Not financial advice.
 - Hashtags: #candlestickpatterns #quiz #learnontiktok
 - End card (full screen, at least 1.5s): **Educational only. Not financial advice.**
 
 ### 30. The patterns beginners mix up
 - Hook: "Most beginners mix up these two patterns. Can you tell them apart?"
-- Shots: (1) Quiz question: bear flag vs rising wedge. (2) Pause, answer. (3) Side-by-side library illustrations with the one difference highlighted.
+- Shots: (1) Quiz question: bear flag vs rising wedge. (2) Pause, answer. (3) Side-by-side library illustrations with the one difference circled in your editor.
 - On-screen text: "Bear flag or rising wedge?" / "Flag: after a sharp drop, parallel lines" / "Wedge: lines getting closer" / "Practice in the app"
 - Caption: Bear flag vs rising wedge: the one difference that separates them. Educational only. Not financial advice.
 - Hashtags: #bearflag #risingwedge #chartpatterns #quiz

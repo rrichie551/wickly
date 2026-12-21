@@ -12,7 +12,9 @@
     "typecheck": "tsc --noEmit",
     "check": "tsc --noEmit && jest && npm --prefix server test",
     "export:web": "EXPO_OFFLINE=1 expo export --platform web --output-dir dist-web",
-    "e2e": "npm run export:web && cd e2e && npm install --silent && node e2e.mjs ../dist-web && node layout-test.mjs ../dist-web ../dist-shots"
+    "e2e": "cd e2e && npm install --silent && cd .. && EXPO_PUBLIC_API_URL=http://localhost:8787 EXPO_OFFLINE=1 expo export --platform web --output-dir dist-web-api && node e2e/e2e.mjs dist-web-api && npm run export:web && node e2e/layout-test.mjs dist-web dist-shots",
+    "site": "server/node_modules/.bin/tsx tools/build-site.ts",
+    "store:images": "npm run export:web && cd tools && node store-shots.mjs ../dist-web && node marketing-images.mjs"
   },
   "jest": {
     "preset": "jest-expo",

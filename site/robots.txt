@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://wickly.app/sitemap.xml

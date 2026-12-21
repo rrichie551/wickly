@@ -21,8 +21,6 @@ appId: com.wicklyapp.app
     id: "home-read"
 - tapOn:
     id: "choose-sample"
-- tapOn:
-    id: "consent-ok"
 - extendedWaitUntil:
     visible:
       id: "result-summary"
@@ -30,18 +28,18 @@ appId: com.wicklyapp.app
 - takeScreenshot: ${OUT}/03-result
 - scrollUntilVisible:
     element:
-      id: "result-nudge-cta"
+      id: "result-try-own"
     direction: DOWN
 - takeScreenshot: ${OUT}/04-result-end
 - tapOn:
-    id: "result-nudge-cta"
+    id: "result-close"
+- tapOn:
+    id: "home-status"
 - assertVisible:
     id: "paywall-buy"
 - takeScreenshot: ${OUT}/05-paywall
 - tapOn:
     id: "paywall-close"
-- tapOn:
-    id: "result-close"
 - tapOn:
     id: "tab-learn"
 - assertVisible: "Spot the pattern"

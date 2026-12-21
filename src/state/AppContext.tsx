@@ -1,9 +1,10 @@
 import React, { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState } from 'react';
 import { Platform } from 'react-native';
-import { analyzeChart, fetchUsage, type Usage } from '../core/api';
+import { analyzeChart, fetchUsage, type AnalyzeResult, type Usage } from '../core/api';
 import { addRead, loadHistory, newId, saveHistory, type Read } from '../core/history';
 import { canPractice, todayKey } from '../core/practice';
 import { FREE_READS } from '../config';
+import { SAMPLE_ANALYSIS } from '../../shared/sample';
 import { getJSON, setJSON } from '../platform/storage';
 import { forgetImage, keepImage, pickChart, type Picked, type Source } from '../platform/images';
 import { getIsPro, getUserId, initPurchases, onProChange } from '../purchases';
@@ -143,7 +144,10 @@ export function AppProvider({ children, initial }: { children: React.ReactNode; 
 
   const runRead = useCallback(async (image: Picked, sample = false) => {
     setStack((s) => [...s, { name: 'reading', image }]);
-    const res = await analyzeChart({ base64: image.base64, mime: image.mime, userId, isPro, freeUsed: prefsRef.current.freeUsed });
+    // The built-in sample chart has a ready-made read: nothing is sent and no free read is used.
+    const res: AnalyzeResult = sample
+      ? await new Promise((r) => setTimeout(() => r({ ok: true, analysis: SAMPLE_ANALYSIS, usage: usage ?? { pro: isPro, freeLeft: Math.max(0, FREE_READS - prefsRef.current.freeUsed), todayLeft: 0 } }), 1800))
+      : await analyzeChart({ base64: image.base64, mime: image.mime, userId, isPro, freeUsed: prefsRef.current.freeUsed });
     if (!res.ok) {
       if (res.usage) setUsage(res.usage);
       if (res.kind === 'paywall') {
@@ -154,7 +158,7 @@ export function AppProvider({ children, initial }: { children: React.ReactNode; 
       notify(res.message);
       return;
     }
-    setUsage(res.usage);
+    if (!sample) setUsage(res.usage);
     if (!res.analysis.isChart) {
       setStack((s) => s.slice(0, -1));
       notify(res.analysis.summary ? `That doesn’t look like a price chart. ${res.analysis.summary}` : 'That doesn’t look like a price chart. Try a screenshot of one.');
@@ -167,12 +171,18 @@ export function AppProvider({ children, initial }: { children: React.ReactNode; 
     dropped.forEach((d) => forgetImage(d.imageUri));
     setHistory(list);
     if (!initial) saveHistory(list);
-    if (!isPro) setPrefs({ freeUsed: prefsRef.current.freeUsed + 1 });
+    if (!isPro && !sample) setPrefs({ freeUsed: prefsRef.current.freeUsed + 1 });
     setStack((s) => [...s.slice(0, -1), { name: 'result', id, fresh: true }]);
-  }, [userId, isPro, notify, setPrefs, initial]);
+  }, [userId, isPro, notify, setPrefs, initial, usage]);
 
   const startRead = useCallback(async (source: Source) => {
     setChooserOpen(false);
+    if (source === 'sample') {
+      const picked = await pickChart('sample');
+      if (picked.ok) await runRead(picked.image, true);
+      else notify('The sample chart couldn’t be opened.');
+      return;
+    }
     if (!prefsRef.current.aiConsent) {
       pendingSource.current = source;
       setConsentOpen(true);
@@ -188,7 +198,7 @@ export function AppProvider({ children, initial }: { children: React.ReactNode; 
       else if (picked.reason === 'failed') notify('That image couldn’t be opened. Try another one.');
       return;
     }
-    await runRead(picked.image, source === 'sample');
+    await runRead(picked.image, false);
   }, [isPro, freeLeft, go, notify, runRead]);
 
   const closeConsent = useCallback((agreed: boolean) => {

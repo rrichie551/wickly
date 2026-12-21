@@ -13,7 +13,7 @@ import { colors, fonts, space, text } from '../ui/theme';
 const REASONS = ['The levels are in the wrong place', 'The pattern is wrong', 'It sounds like financial advice', 'Something else'];
 
 export default function Result({ id, fresh }: { id: string; fresh?: boolean }) {
-  const { history, back, go, tab, isPro, freeLeft, deleteRead, userId, notify } = useApp();
+  const { history, back, go, tab, isPro, freeLeft, deleteRead, userId, notify, setChooserOpen } = useApp();
   const [reportOpen, setReportOpen] = useState(false);
   const [confirmDelete, setConfirmDelete] = useState(false);
   const read = history.find((r) => r.id === id);
@@ -28,6 +28,7 @@ export default function Result({ id, fresh }: { id: string; fresh?: boolean }) {
   const a = read.analysis;
   const done = () => (fresh ? tab('home') : back());
   const showNudge = !isPro && freeLeft <= 0 && fresh;
+  const showTryOwn = !showNudge && read.sample && fresh;
 
   return (
     <Screen testID="result">
@@ -146,6 +147,16 @@ export default function Result({ id, fresh }: { id: string; fresh?: boolean }) {
             style={({ pressed }) => ({ marginTop: space(5), alignSelf: 'flex-start', backgroundColor: colors.paper, borderRadius: 99, paddingHorizontal: space(5), paddingVertical: space(3), opacity: pressed ? 0.8 : 1 })}>
             <Text style={{ fontFamily: fonts.sansSemi, fontSize: 15, color: colors.ink }}>See Wickly Pro</Text>
           </Pressable>
+        </Card>
+      ) : null}
+
+      {showTryOwn ? (
+        <Card style={{ marginTop: space(8) }} testID="result-try-own">
+          <Text style={text.heading}>Now try one of your own</Text>
+          <Text style={[text.body, { marginTop: space(2) }]}>
+            {isPro ? 'Snap any chart on a screen, or upload a screenshot.' : 'Your first read of your own chart is free. A screenshot gives the sharpest result.'}
+          </Text>
+          <Button title="Read a chart" icon="camera" onPress={() => { tab('home'); setTimeout(() => setChooserOpen(true), 250); }} testID="result-try-own-cta" style={{ marginTop: space(5) }} />
         </Card>
       ) : null}
 

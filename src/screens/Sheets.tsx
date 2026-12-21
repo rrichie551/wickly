@@ -33,7 +33,7 @@ export function ChooserSheet() {
         <Divider />
         <Option icon="image" title="Upload a screenshot" detail="Sharpest results, crop to the chart" onPress={() => startRead('library')} testID="choose-library" />
         <Divider />
-        <Option icon="spark" title="Try the sample chart" detail="See how a read works" onPress={() => startRead('sample')} testID="choose-sample" />
+        <Option icon="spark" title="Try the sample chart" detail="See a full read. Free, nothing is sent" onPress={() => startRead('sample')} testID="choose-sample" />
       </View>
     </Sheet>
   );
