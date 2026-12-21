@@ -38,8 +38,12 @@ appId: com.wicklyapp.app
       id: "result-try-own"
     direction: DOWN
 - takeScreenshot: 04-result-end
+- scrollUntilVisible:
+    element:
+      id: "result-done"
+    direction: DOWN
 - tapOn:
-    id: "result-close"
+    id: "result-done"
 - tapOn:
     id: "home-status"
 - assertVisible:
