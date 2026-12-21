@@ -50,11 +50,11 @@ jobs:
           script: |
             adb install -r android/app/build/outputs/apk/release/app-release.apk
             mkdir -p shots/phone shots/small shots/tablet
-            maestro test -e OUT=$GITHUB_WORKSPACE/shots/phone .maestro/smoke.yaml
+            maestro test --test-output-dir shots/phone .maestro/smoke.yaml
             adb shell wm size 720x1280 && adb shell wm density 320
-            maestro test -e OUT=$GITHUB_WORKSPACE/shots/small .maestro/smoke.yaml
+            maestro test --test-output-dir shots/small .maestro/smoke.yaml
             adb shell wm size 1600x2560 && adb shell wm density 320
-            maestro test -e OUT=$GITHUB_WORKSPACE/shots/tablet .maestro/smoke.yaml
+            maestro test --test-output-dir shots/tablet .maestro/smoke.yaml
             adb shell wm size reset && adb shell wm density reset
       - uses: actions/upload-artifact@v4
         if: always()

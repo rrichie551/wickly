@@ -49,7 +49,7 @@ jobs:
             xcrun simctl bootstatus "$udid" -b
             xcrun simctl install "$udid" "$APP"
             mkdir -p shots/$name
-            maestro --device "$udid" test -e OUT=$GITHUB_WORKSPACE/shots/$name .maestro/smoke.yaml
+            maestro --device "$udid" test --test-output-dir shots/$name .maestro/smoke.yaml
             xcrun simctl shutdown "$udid"
           }
           run "$(pick 'iPhone 1[67] Pro Max')" iphone-large
