@@ -1,0 +1,23 @@
+name = "wickly-api"
+main = "src/index.ts"
+compatibility_date = "2026-12-01"
+
+# Create the namespace once with:  npx wrangler kv namespace create USAGE
+# then paste the id it prints here.
+[[kv_namespaces]]
+binding = "USAGE"
+id = "REPLACE_WITH_KV_NAMESPACE_ID"
+
+[vars]
+PROVIDER = "gemini"
+GEMINI_MODEL = "gemini-2.5-flash"
+ENTITLEMENT = "pro"
+FREE_SCANS = "1"
+PRO_DAILY_LIMIT = "40"
+IP_DAILY_LIMIT = "60"
+ALLOWED_ORIGINS = ""
+
+# Secrets (never put these in this file):
+#   npx wrangler secret put GEMINI_API_KEY
+#   npx wrangler secret put REVENUECAT_SECRET_KEY     (RevenueCat > API keys > Secret API key, v1)
+#   npx wrangler secret put OPENAI_API_KEY            (only if PROVIDER = "openai")

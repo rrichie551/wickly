@@ -1,0 +1,66 @@
+{
+  "expo": {
+    "name": "Wickly",
+    "slug": "wickly",
+    "scheme": "wickly",
+    "version": "1.0.0",
+    "orientation": "default",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#F5F2EA",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#F5F2EA"
+    },
+    "ios": {
+      "bundleIdentifier": "com.wicklyapp.app",
+      "supportsTablet": true,
+      "buildNumber": "1",
+      "config": { "usesNonExemptEncryption": false },
+      "infoPlist": {
+        "NSCameraUsageDescription": "Wickly uses the camera so you can take a photo of a price chart to have it explained.",
+        "NSPhotoLibraryUsageDescription": "Wickly opens your photos so you can choose a chart screenshot to have it explained."
+      },
+      "privacyManifests": {
+        "NSPrivacyTracking": false,
+        "NSPrivacyTrackingDomains": [],
+        "NSPrivacyAccessedAPITypes": [
+          { "NSPrivacyAccessedAPIType": "NSPrivacyAccessedAPICategoryUserDefaults", "NSPrivacyAccessedAPITypeReasons": ["CA92.1"] }
+        ]
+      }
+    },
+    "android": {
+      "package": "com.wicklyapp.app",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "backgroundColor": "#F5F2EA",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "blockedPermissions": [
+        "android.permission.RECORD_AUDIO",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.READ_MEDIA_VIDEO",
+        "android.permission.READ_MEDIA_AUDIO",
+        "android.permission.SYSTEM_ALERT_WINDOW"
+      ],
+      "predictiveBackGestureEnabled": false
+    },
+    "web": { "favicon": "./assets/favicon.png", "bundler": "metro" },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Wickly opens your photos so you can choose a chart screenshot to have it explained.",
+          "cameraPermission": "Wickly uses the camera so you can take a photo of a price chart to have it explained.",
+          "microphonePermission": false
+        }
+      ],
+      "expo-font",
+      "expo-asset"
+    ],
+    "extra": { "eas": { "projectId": "" } }
+  }
+}

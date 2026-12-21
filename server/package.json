@@ -1,0 +1,17 @@
+{
+  "name": "wickly-api",
+  "private": true,
+  "type": "module",
+  "description": "Wickly's small API: checks Pro on RevenueCat, counts free scans, asks the vision model, cleans its answer. Runs on Cloudflare Workers.",
+  "scripts": {
+    "test": "vitest run",
+    "dev:local": "tsx dev-server.ts",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2",
+    "wrangler": "^4.176.0"
+  }
+}

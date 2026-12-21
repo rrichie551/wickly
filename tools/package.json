@@ -1,0 +1,7 @@
+{
+  "name": "wickly-tools",
+  "private": true,
+  "type": "module",
+  "description": "Image and screenshot scripts. Run `npm install` here first.",
+  "dependencies": { "sharp": "*", "@sparticuz/chromium": "*", "puppeteer-core": "*", "serve-handler": "*" }
+}
