@@ -49,6 +49,7 @@ jobs:
           emulator-options: -no-window -gpu swiftshader_indirect -no-snapshot -noaudio -no-boot-anim
           script: |
             adb install -r android/app/build/outputs/apk/release/app-release.apk
+            sleep 30; adb shell input keyevent KEYCODE_HOME   # let the emulator settle before testing
             mkdir -p shots/phone shots/small shots/tablet
             maestro test --test-output-dir shots/phone .maestro/smoke.yaml || { echo "::group::Screen text at failure"; maestro hierarchy | grep -oE '"(text|accessibilityText|resource-id)" *: *"[^"]+"' | sort -u | head -80; echo "::endgroup::"; echo "::group::App log"; adb logcat -d | grep -E "ReactNativeJS|AndroidRuntime|Expo|ImageManipulator" | tail -80; echo "::endgroup::"; exit 1; }
             adb shell wm size 720x1280 && adb shell wm density 320

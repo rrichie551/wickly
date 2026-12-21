@@ -5,10 +5,16 @@ appId: com.wicklyapp.app
 ---
 - launchApp:
     clearState: true
+# Slow CI emulators sometimes show a system "isn't responding" dialog; wait it out.
+- runFlow:
+    when:
+      visible: ".*(isn't|isn’t) responding.*"
+    commands:
+      - tapOn: "Wait"
 - extendedWaitUntil:
     visible:
       id: "onboarding-next"
-    timeout: 30000
+    timeout: 60000
 - takeScreenshot: 01-onboarding
 - tapOn:
     id: "onboarding-next"
