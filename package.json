@@ -23,6 +23,9 @@
       "/node_modules/",
       "/e2e/",
       "/server/"
+    ],
+    "setupFiles": [
+      "./jest.setup.js"
     ]
   },
   "dependencies": {

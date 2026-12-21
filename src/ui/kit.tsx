@@ -8,15 +8,17 @@ import { colors, fonts, radius, space, text, MAX_CONTENT } from './theme';
 import { Icon, type IconName } from './Icon';
 
 /** A full screen with the paper background and a centred reading column. */
-export function Screen({ children, scroll = true, testID, footer, max = MAX_CONTENT, bg = colors.paper }: {
+export function Screen({ children, scroll = true, testID, footer, max = MAX_CONTENT, bg = colors.paper, center }: {
   children: React.ReactNode; scroll?: boolean; testID?: string; footer?: React.ReactNode; max?: number; bg?: string;
+  /** Centre short content vertically on tall screens (tablets). */
+  center?: boolean;
 }) {
   const insets = useSafeAreaInsets();
   const column = { width: '100%' as const, maxWidth: max, alignSelf: 'center' as const, paddingHorizontal: space(5) };
   return (
     <View style={[st.screen, { backgroundColor: bg, paddingTop: insets.top }]} testID={testID}>
       {scroll ? (
-        <ScrollView style={{ flex: 1 }} contentContainerStyle={{ paddingBottom: footer ? space(6) : insets.bottom + space(10) }} showsVerticalScrollIndicator={false}>
+        <ScrollView style={{ flex: 1 }} contentContainerStyle={[{ paddingBottom: footer ? space(6) : insets.bottom + space(10) }, center && { flexGrow: 1, justifyContent: 'center' }]} showsVerticalScrollIndicator={false}>
           <View style={column}>{children}</View>
         </ScrollView>
       ) : (

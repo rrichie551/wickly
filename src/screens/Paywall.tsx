@@ -42,6 +42,7 @@ export default function Paywall({ reason }: { reason: PaywallReason }) {
 
   return (
     <Screen
+      center
       testID="paywall"
       footer={
         <View>

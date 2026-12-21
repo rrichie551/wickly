@@ -274,7 +274,7 @@ export function matchPattern(name: string): Pattern | undefined {
   if (!n) return undefined;
   const alias: Record<string, string> = {
     'h and s': 'head-and-shoulders', 'inverse h and s': 'inverse-head-and-shoulders',
-    'inverted head and shoulders': 'inverse-head-and-shoulders', 'reverse head and shoulders': 'inverse-head-and-shoulders',
+    'inverted head and shoulders': 'inverse-head-and-shoulders', 'inverted h and s': 'inverse-head-and-shoulders', 'reverse head and shoulders': 'inverse-head-and-shoulders',
     'bullish flag': 'bull-flag', 'bearish flag': 'bear-flag', 'support': 'support-resistance', 'resistance': 'support-resistance',
     'range': 'rectangle-range', 'rectangle': 'rectangle-range', 'consolidation': 'rectangle-range', 'trading range': 'rectangle-range',
     'cup with handle': 'cup-and-handle', 'saucer': 'rounding-bottom', 'saucer bottom': 'rounding-bottom',
@@ -284,7 +284,13 @@ export function matchPattern(name: string): Pattern | undefined {
   if (alias[n]) return PATTERN_BY_ID[alias[n]];
   const exact = PATTERNS.find((p) => p.name.toLowerCase() === n || p.id.replace(/-/g, ' ') === n);
   if (exact) return exact;
-  // Longest library name contained in the text wins ("possible bull flag forming" -> bull flag).
-  const hits = PATTERNS.filter((p) => n.includes(p.name.toLowerCase())).sort((a, b) => b.name.length - a.name.length);
-  return hits[0];
+  // Otherwise the longest name or alias found inside the text wins
+  // ("possible bullish flag forming" -> bull flag, "inverse head and shoulders" beats "head and shoulders").
+  const padded = ` ${n} `;
+  const candidates: [string, string][] = [
+    ...PATTERNS.map((p) => [p.name.toLowerCase(), p.id] as [string, string]),
+    ...Object.entries(alias).filter(([k]) => k.length > 5),
+  ];
+  const hit = candidates.filter(([k]) => padded.includes(` ${k} `)).sort((a, b) => b[0].length - a[0].length)[0];
+  return hit ? PATTERN_BY_ID[hit[1]] : undefined;
 }

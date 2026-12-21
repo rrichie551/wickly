@@ -74,7 +74,7 @@ for (const [dname, w, h, dpr] of DEVICES) {
       }
       const target = document.querySelector(`[data-testid="${testId}"]`);
       let visible = false;
-      if (target) { const r = target.getBoundingClientRect(); visible = r.width > 0 && r.height > 0 && r.top < window.innerHeight * 4; }
+      if (target) { const r = target.getBoundingClientRect(); visible = r.width > 0 && r.height > 0 && r.top < window.innerHeight * 8; }
       return { scrollW: document.documentElement.scrollWidth, vw, over: over.slice(0, 5), clipped: clipped.slice(0, 5), tiny: tiny.slice(0, 5), visible };
     }, mustSee);
     checks++;

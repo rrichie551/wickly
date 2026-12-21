@@ -1,0 +1,53 @@
+# Walks the main path on a real simulator/emulator build made with EXPO_PUBLIC_DEMO_AI=1
+# (sample read, no server) and EXPO_PUBLIC_SIMULATE_PURCHASES=1 (no store). Saves screenshots.
+appId: com.wicklyapp.app
+---
+- launchApp:
+    clearState: true
+- extendedWaitUntil:
+    visible:
+      id: "onboarding-next"
+    timeout: 30000
+- takeScreenshot: ${OUT}/01-onboarding
+- tapOn:
+    id: "onboarding-next"
+- tapOn:
+    id: "onboarding-next"
+- tapOn:
+    id: "onboarding-next"
+- assertVisible: "Read a chart"
+- takeScreenshot: ${OUT}/02-home
+- tapOn:
+    id: "home-read"
+- tapOn:
+    id: "choose-sample"
+- tapOn:
+    id: "consent-ok"
+- extendedWaitUntil:
+    visible:
+      id: "result-summary"
+    timeout: 20000
+- takeScreenshot: ${OUT}/03-result
+- scrollUntilVisible:
+    element:
+      id: "result-nudge-cta"
+    direction: DOWN
+- takeScreenshot: ${OUT}/04-result-end
+- tapOn:
+    id: "result-nudge-cta"
+- assertVisible:
+    id: "paywall-buy"
+- takeScreenshot: ${OUT}/05-paywall
+- tapOn:
+    id: "paywall-close"
+- tapOn:
+    id: "result-close"
+- tapOn:
+    id: "tab-learn"
+- assertVisible: "Spot the pattern"
+- takeScreenshot: ${OUT}/06-learn
+- tapOn:
+    id: "practice-start"
+- tapOn:
+    id: "option-0"
+- takeScreenshot: ${OUT}/07-practice

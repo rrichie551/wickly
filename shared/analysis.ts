@@ -134,6 +134,7 @@ export function cleanText(input: unknown, max = 600): string {
   const kept = splitSentences(t).filter((s) => !ADVICE.some((re) => re.test(s)));
   t = kept.join(' ');
   for (const [re, rep] of SOFTEN) t = t.replace(re, rep);
+  t = t.replace(/\s+/g, ' ').replace(/\s+([.,;:!?])/g, '$1');
   if (t.length > max) t = t.slice(0, max - 1).replace(/\s+\S*$/, '') + '…';
   return t.trim();
 }

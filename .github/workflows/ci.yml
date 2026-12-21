@@ -1,0 +1,41 @@
+name: CI (types, unit tests, API tests, browser tests on 11 screen sizes)
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm ci
+        working-directory: server
+      - run: npx tsc --noEmit
+      - run: npx jest --ci
+      - run: npm test
+        working-directory: server
+      - name: Install browser test tools
+        run: npm install --no-audit --no-fund
+        working-directory: e2e
+      - name: End to end against the API (mock AI)
+        run: |
+          EXPO_PUBLIC_API_URL=http://localhost:8787 EXPO_OFFLINE=1 npx expo export --platform web --output-dir dist-web-api
+          node e2e/e2e.mjs dist-web-api
+      - name: Layout checks on 11 phone and tablet sizes
+        run: |
+          EXPO_OFFLINE=1 npx expo export --platform web --output-dir dist-web
+          node e2e/layout-test.mjs dist-web dist-shots
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: layout-screenshots
+          path: dist-shots
